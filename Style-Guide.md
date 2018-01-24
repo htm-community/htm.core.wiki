@@ -1,1 +1,3 @@
 This is the style guide...
+
+Where is Numenta's? Let's just copy that.
