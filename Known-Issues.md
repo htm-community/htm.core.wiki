@@ -1,3 +1,0 @@
-Everything is fine...
-
-![](https://fluffykittenparty.files.wordpress.com/2016/04/this-is-fine.jpg?w=300&h=299)
