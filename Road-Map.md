@@ -1,5 +1,3 @@
-# Project Road Map
-
 ## Now: Usability
 Anyone should be able to use this project.  It should be quick for someone who is unfamiliar with this project to download, compile, and write a simple program with it.  Having an easy to use library isn't going to attract many users, but having a difficult to use library will certainly deter potential users.  To this end we are working on:
 * Removing unneeded or unwanted dependencies, including Swig & Boost.
