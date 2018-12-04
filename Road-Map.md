@@ -9,6 +9,6 @@ Anyone should be able to use this project.  It should be quick for someone who i
 Nupic should be fast enough to process data in real time.  This is important for building real world applications.  Speed also helps with research by decreasing the run time of experiments.
 
 ## Later: Research
-As our understanding of the brain continues to improve, and so should this project.  The Numenta research group has made several innovations/discoveries which are worth incorporating into this project.  I'm sure everyone has a few theories about to improve HTM.  Ideas for improvements include:
+As our understanding of the brain continues to improve, so should this project.  The Numenta research group has made several innovations/discoveries which are worth incorporating into this project.  I'm sure everyone has a few theories about how to improve HTM.  Ideas for improvements include:
 * ColumnPooler/TemporalPooler
 * Extended Temporal Memory
