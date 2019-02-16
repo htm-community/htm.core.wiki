@@ -10,10 +10,16 @@ This is a list of all of the python encoders in nupic.py.
 
 ### random_distributed_scalar.py
  * This should use a PRNG instead of bins.  We can measure the discrepancy that occurs by chance in test cases.
+    - Procedure using Psuedo Random Number Generator:
+```Python
+for offset in range(num_on_bits):
+    index = int(input_value / resolution) + offset
+    output_sdr.dense[ hash(index) % output_sdr.size ] = True
+```
 
 ### sdr_category.py
- * Good, could be great with SDR tools
- * Instead of checking for exact duplicates, use a minimum overlap.
+ * Each category is encoded by a randomly generated SDR.
+ * Good, could be great with SDR tools.  Instead of checking for exact duplicates, use a minimum overlap.
 
 ### scalar.py & category.py
  * These return SDRs with contiguous activations, which makes them good for visualizations and explaining basic concepts about encoders.
@@ -28,7 +34,7 @@ This is a list of all of the python encoders in nupic.py.
  * There are better ways to do this, using SDRs.
 
 ### coordinate.py & geospatial_coordinate.py
- * Both of these can be replaced with RDSEs & Intersection.
+ * Both of these can be implemented with RDSEs & Intersection.
 
 ### pass_through.py & sparse_pass_through.py
  * Artifact of an over-engineered system?
@@ -51,5 +57,5 @@ Provide the following encoders in C++ with Python bindings:
 
 Provide python implementations of the following encoders, by copying from nupic.py to nupic.cpp as part of issue #216
  * Scalar
- * SDR-Category
+ * SDR-Category  -  Implementation must use python `hash()`.
  * delta.py, logarithm.py, date.py
