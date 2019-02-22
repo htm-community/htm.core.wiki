@@ -61,7 +61,9 @@ sdr.randomize( sparsity )
 sdr.addNoise( percentNoise )
 ```
 
-The SDR has tools to measure it.  These tools use exponential rolling averages to incorporate data, and can be setup to automatically track an SDR by registering callbacks.  Example Usage of `SDR_Metrics`.
+The SDR has tools to measure it.  The class `SDR_Metrics` combines all of these measurement tools into one convenient class.  It can be setup to automatically track an SDR by registering callbacks.  
+
+These tools use exponential moving averages to incorporate data.  These exponents are controlled by a parameter `period` which is related to the time-scale of the data, how fast it moves.  While there are fewer data points than the period, a regular average is used instead of an exponential moving average.  Example Usage of `SDR_Metrics`.
 ```python
 A = SDR( 2000 )
 M = SDR_Metrics( A, period = 1000 )
