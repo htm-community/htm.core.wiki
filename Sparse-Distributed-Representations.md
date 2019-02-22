@@ -23,9 +23,10 @@ format and is cached so getting a value in one format many times incurs no extra
 performance cost.  Assigning to the SDR via any one of these properties clears
 the cached values and causes them to be recomputed as needed.
 
-Example usage:
+### Example usage:
 ```python
 from nupic.bindings.algorithms import *
+import numpy   # SDR actually uses all numpy arrays, but will accept a list.
 
 # Make an SDR with 9 values, arranged in a (3 x 3) grid.
 X = SDR(dimensions = (3, 3))
@@ -54,18 +55,23 @@ X.dense     # This line will resuse the result of the previous line
 ```
 
 Here are some other interesting SDR methods:
-```
+```python
 sdr.getSparsity()
-sdr.getOverlap( sdr )
+sdr.getOverlap( sdr )        # Returns number of bits which overlap
 sdr.randomize( sparsity )
-sdr.addNoise( percentNoise )
+sdr.addNoise( percentNoise ) # Moves a fraction of the active bits to new locations.
 ```
+
+
+***
+
+## Measurement Tools
 
 The SDR has tools to measure it.  The class `SDR_Metrics` combines all of these measurement tools into one convenient class.  It can be setup to automatically track an SDR by registering callbacks.  
 
 These tools use exponential moving averages to incorporate data.  These exponents are controlled by a parameter `period` which is related to the time-scale of the data, how fast it moves.  While there are fewer data points than the period, a regular average is used instead of an exponential moving average.  
 
-Example Usage of `SDR_Metrics`.
+### Example Usage of `SDR_Metrics`.
 ```python
 A = SDR( 2000 )
 M = SDR_Metrics( A, period = 1000 )
