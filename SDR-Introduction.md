@@ -2,14 +2,14 @@ A sparse distributed representation (SDR) is a set of boolean values which repre
 state of a group of neurons or their associated processes.  There is a new class to represent an SDR.  The SDR class has methods to hold, measure, and manipulate them.  Many of the algorithms pass and return SDRs.  For complete documentation see `help(SDR)`.  Here is a shortened except from the documentation: 
 
 SDR's have three commonly used data formats which are:
-*   dense
+*   **dense**
     A numpy array of boolean values, representing all of the bits in the SDR.
     This format allows random-access queries of the SDRs values.
-*   flatSparse
+*   **flatSparse**
     A numpy array containing the indices of only the true values in the SDR.
     These are indices into the flattened SDR. This format allows for quickly
     accessing all of the true bits in the SDR.
-*   sparse
+*   **sparse**
     List of numpy arrays, containing the indices of only the true values in the
     SDR.  This is a list of lists: the outer list contains an entry for each
     dimension in the SDR. The inner lists contain the coordinates of each true bit.
