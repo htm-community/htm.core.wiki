@@ -1,3 +1,13 @@
-This is the style guide...
+We do not strictly enforce a coding style.  Nonetheless all code should be readable by computers as well as humans.
 
-Where is Numenta's? Let's just copy that.
+### Comments:
+ * Use them.  Neuroscience is already complicated enough.
+ * If during a code-review you need to explain something, then you should put your explanation into in-line comments in the source code.
+
+### Python Coders should be familiar with the pep-8 style guide:
+ * https://www.python.org/dev/peps/pep-0008/
+
+### C++ code:
+ * Use spaces, not tabs
+ * camelCase
+ * The names of private variables should end with an underscore `_`
