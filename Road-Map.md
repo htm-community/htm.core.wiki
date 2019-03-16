@@ -11,6 +11,6 @@ Nupic should be fast enough to process data in real time.  This is important for
 
 ## Later: Research
 As our understanding of the brain continues to improve, so should this project.  The Numenta research group has made several innovations/discoveries which are worth incorporating into this project.  Ideas for improvements include:
-* ColumnPooler/TemporalPooler
+* ColumnPooler
 
 Please feel free to add to this list or open an issue describing what you'd like to see added to this project.
