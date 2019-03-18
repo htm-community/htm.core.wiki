@@ -62,7 +62,7 @@ sdr.randomize( sparsity )
 sdr.addNoise( percentNoise ) # Moves a fraction of the active bits to new locations.
 ```
 ### Tools for working with SDRs
-The SDR has several subclasses which operate on SDR instances.  These tools automatically compute their result when their data is accessed, and update their result when their input SDR's change values.  
+The SDR has several subclasses which operate on other SDR instances.  These tools automatically compute their result when their data is accessed, and update their result when their input SDR's change values.  
 * Concatenation
 * Intersection
 * Reshape
@@ -71,11 +71,11 @@ The SDR has several subclasses which operate on SDR instances.  These tools auto
 
 ## Measurement Tools
 
-The SDR has tools to measure it.  The class `SDR_Metrics` combines all of these measurement tools into one convenient class.  It can be setup to automatically track an SDR via callbacks.
+The SDR has tools to measure it.  The class `sdr.Metrics` combines all of these measurement tools into one convenient class.  It can be setup to automatically track an SDR via callbacks.
 
 These tools use exponential moving averages to incorporate data.  These exponents are controlled by a parameter `period` which is related to the time-scale of the data, how fast it moves.  While there are fewer data points than the period, a regular average is used instead of an exponential moving average.  
 
-### Example Usage of `SDR_Metrics`.
+### Example Usage of `sdr.Metrics`.
 ```python
 from nupic.bindings.sdr import SDR, Metrics
 A = SDR( 2000 )
