@@ -1,5 +1,5 @@
 A sparse distributed representation (SDR) is a set of boolean values which represent the
-state of a group of neurons or their associated processes.  There is a new class to represent an SDR.  The SDR class has methods to hold, measure, and manipulate them.  Many of the algorithms pass and return SDRs.  For complete documentation see `help(SDR)`.  Here is a shortened except from the documentation:
+state of a group of neurons or their associated processes.  There is a new class to represent an SDR.  The SDR class has methods to hold, measure, and manipulate them.  Many of the algorithms pass and return SDRs.  For complete documentation see `help(nupic.bindings.sdr.SDR)`.  Here is a shortened except from the documentation:
 
 SDR's have three commonly used data formats which are:
 *   **dense**
