@@ -61,7 +61,11 @@ sdr.getOverlap( sdr )        # Returns number of bits which overlap
 sdr.randomize( sparsity )
 sdr.addNoise( percentNoise ) # Moves a fraction of the active bits to new locations.
 ```
-
+### Tools for working with SDRs
+The SDR has several subclasses which operate on SDR instances.  These tools automatically compute their result when their data is accessed, and update their result when their input SDR's change values.  
+* Concatenation
+* Intersection
+* Reshape
 
 ***
 
