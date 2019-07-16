@@ -1,3 +1,3 @@
-# Welcome to the nupic.cpp wiki!
+# Welcome to the HTM.core wiki!
 
 For science see: https://numenta.org/
